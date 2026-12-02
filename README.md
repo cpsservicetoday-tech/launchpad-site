@@ -31,3 +31,7 @@ A complete, deployable, SEO-loaded HVAC website with a built-in AI assistant.
 ```
 cd build && python3 pages.py
 ```
+
+## Lead alerts
+
+Every lead saved by `/api/lead` is also POSTed as JSON to the URL in the `LEAD_WEBHOOK_URL` environment variable (Vercel, Production). It points at the Zapier workflow "Website Lead Alert", which emails the office and adds the lead to Housecall Pro as a customer tagged "Website Lead". If the variable is missing or the webhook fails, the lead is still saved and the visitor is shown the text/email fallback.
