@@ -9,6 +9,31 @@
       "source": "/:page((?!api/|blog).*\\.html)",
       "destination": "https://www.launchpadservices.com/",
       "permanent": true
+    },
+    {
+      "source": "/blog/ac-cant-keep-up-brevard-humidity/",
+      "destination": "https://www.launchpadservices.com/blog/ac-cant-keep-up-brevard-humidity/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ac-repair-vs-replace-florida/",
+      "destination": "https://www.launchpadservices.com/blog/ac-repair-vs-replace-florida/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/maintenance-plan-savings-palm-bay/",
+      "destination": "https://www.launchpadservices.com/blog/maintenance-plan-savings-palm-bay/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/salt-air-beachside-ac-guide/",
+      "destination": "https://www.launchpadservices.com/blog/salt-air-beachside-ac-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!api/|blog$|blog/|assets/|sitemap\\.xml$|robots\\.txt$).+)",
+      "destination": "https://www.launchpadservices.com/:path",
+      "permanent": true
     }
   ],
   "rewrites": [
